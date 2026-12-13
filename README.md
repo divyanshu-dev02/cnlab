@@ -1,5 +1,17 @@
 # Computer Networks Lab Programs
 
+## Read the code on mobile
+
+Open an image below, then zoom in to read the source. Each image contains a complete program:
+
+- [CRC](images/Crc.png)
+- [Sliding Window](images/SlidingWindowProtocol.png)
+- [Shortest Path Algorithms](images/ShortestPathAlgorithms.png)
+- [RSA](images/RSA.png)
+- [UDP Client](images/UDPClient.png)
+- [UDP Server](images/UDPServer.png)
+- [Leaky Bucket](images/LeakyBucketQueue.png)
+
 ## View source from GitHub
 
 These commands work in terminals where `curl` is installed and the computer is online. On Linux, macOS, Git Bash, and Command Prompt, use `curl`. In Windows PowerShell, replace `curl` with `curl.exe` so PowerShell does not run its `curl` alias instead. Without `-o` or `-O`, the source is printed in the terminal.

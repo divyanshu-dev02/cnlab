@@ -1,0 +1,2 @@
+This is a sample file sent from the TCP server.
+Only files stored in the shared directory can be requested.

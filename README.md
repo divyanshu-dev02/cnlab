@@ -10,6 +10,8 @@ Open an image below, then zoom in to read the source. Each image contains a comp
 - [RSA](images/RSA.png)
 - [UDP Client](images/UDPClient.png)
 - [UDP Server](images/UDPServer.png)
+- [TCP Client](images/TCPClient.png)
+- [TCP Server](images/TCPServer.png)
 - [Leaky Bucket](images/LeakyBucketQueue.png)
 
 ## View source from GitHub
@@ -23,6 +25,8 @@ curl -fsSL https://raw.githubusercontent.com/divyanshu-dev02/cnlab/main/Shortest
 curl -fsSL https://raw.githubusercontent.com/divyanshu-dev02/cnlab/main/RSA.java
 curl -fsSL https://raw.githubusercontent.com/divyanshu-dev02/cnlab/main/UDPClient.java
 curl -fsSL https://raw.githubusercontent.com/divyanshu-dev02/cnlab/main/UDPServer.java
+curl -fsSL https://raw.githubusercontent.com/divyanshu-dev02/cnlab/main/TCPClient.java
+curl -fsSL https://raw.githubusercontent.com/divyanshu-dev02/cnlab/main/TCPServer.java
 curl -fsSL https://raw.githubusercontent.com/divyanshu-dev02/cnlab/main/LeakyBucketQueue.java
 ```
 
@@ -38,4 +42,21 @@ cat Crc.java
 
 In Windows PowerShell, use `Get-Content .\Crc.java`; in Command Prompt, use `type Crc.java`. You can compile and run a local program without internet if a Java JDK is installed (`javac Crc.java`, then `java Crc`). Install the JDK before going offline if it is not already available.
 
-Programs included: CRC, sliding window, Bellman-Ford and path-vector routing, RSA, UDP client/server, and Leaky Bucket.
+## Run the TCP file transfer
+
+The server listens only on this computer and sends files placed directly inside the `shared` folder. This repository includes `shared/sample.txt` for a test. From the repository folder, open one terminal and start the server:
+
+```sh
+javac TCPServer.java TCPClient.java
+java TCPServer
+```
+
+In a second terminal, run the client and enter `sample.txt` when prompted:
+
+```sh
+java TCPClient
+```
+
+The server handles one client, then exits. Restart it before another request. Keep the two terminals in the same repository folder so the server can find `shared/sample.txt`.
+
+Programs included: CRC, sliding window, Bellman-Ford and path-vector routing, RSA, UDP and TCP client/server examples, and Leaky Bucket.
